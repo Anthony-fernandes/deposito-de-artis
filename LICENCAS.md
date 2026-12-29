@@ -216,3 +216,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 # Artes próprias
 
 Arquivos `fundos/la-*.webp`: criadas para a L.A. Personalizados com o Gemini.
+
+## Museus (domínio público, CC0)
+
+Gravuras, cartazes e pinturas em `fundos/` vêm do Cleveland Museum of Art e do Metropolitan Museum of Art, ambos com acesso aberto CC0.
