@@ -220,3 +220,11 @@ Arquivos `fundos/la-*.webp`: criadas para a L.A. Personalizados com o Gemini.
 ## Museus (domínio público, CC0)
 
 Gravuras, cartazes e pinturas em `fundos/` vêm do Cleveland Museum of Art e do Metropolitan Museum of Art, ambos com acesso aberto CC0.
+
+## Artes de caneca (`fundos/cn-*`)
+
+Dos pacotes de sublimação do acervo da loja ("Artes Para Sublimação em Canecas" e "pac de canecas doar"). Os pacotes não trazem arquivo de licença nem autoria.
+
+## Marca (`marca/`)
+
+Identidade visual da L.A. Personalizados.
